@@ -20,7 +20,7 @@ public class CakeOrdering  implements Subject {
     private int orderCounting=0;
     List<Observer>obs=new ArrayList();
     HashMap<String,Integer>map=new HashMap<String,Integer>();
-    
+    private CakeOrdering(){}
     public static CakeOrdering getInstance(){
         if (instance==null) {
             synchronized(CakeOrdering.class){
